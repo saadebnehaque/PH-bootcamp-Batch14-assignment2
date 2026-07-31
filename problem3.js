@@ -10,7 +10,7 @@ function calculateAiCost(tokensUsed) {
         const cost = Math.floor(paidToken / 100) * 5;
         return cost;
     } else {
-        return 0;
+        return 0; 
     }
 
 }
